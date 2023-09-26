@@ -24,3 +24,6 @@ docker run -i imageName
 ### Pulling and Sharing shared images:
 docker image prune -a : To prune all images from the docker.
 docker pull imagename : download the image.
+
+### To check the logs of the container :
+docker logs <container name>

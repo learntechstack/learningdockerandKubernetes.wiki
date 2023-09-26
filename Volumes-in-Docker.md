@@ -8,3 +8,5 @@ This is a VOLUME label in the docker file.
 
 VOLUME["inside the container", "host image location"].
 
+
+

@@ -23,7 +23,7 @@ docker run -p 3000:80 : her the 3000 port of the host machine is mapped to 80 po
 
 
 
-##Removing Anonymous Volumes
+## Removing Anonymous Volumes
  anonymous volumes are removed automatically, when a container is removed.
 
 This happens when you start / run a container with the --rm option.

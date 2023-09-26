@@ -6,7 +6,28 @@ This is an important concept because using volumes you can persist the data that
 
 This is a VOLUME label in the docker file.
 
-VOLUME["inside the container", "host image location"].
+VOLUME["inside the container"]
+
+## Names volume:
+
+While mapping the volumes, if the name is not given, that is called an anonymous volume, the docker will map an anon volume to the host machine, to check the volumes present in the host you can run the below command.
+docker volume ls.
+
+We cannot create a named volume using the docker file, so this can be done only while running the container.
+
+docker run -v hostfolder:folderInDocker.
+
+So mostly if you will observe in the command, the docker is written in such a way that the host mapping is done on the left side the and the container mappings are done on the right side, this is also true while mapping the ports like 
+
+docker run -p 3000:80 : her the 3000 port of the host machine is mapped to 80 port of the docker container.
+
+
+
+
+ 
+
+
+
 
 
 

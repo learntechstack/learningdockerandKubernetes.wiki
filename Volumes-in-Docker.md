@@ -36,6 +36,30 @@ Now you just start piling up a bunch of unused anonymous volumes - you can clear
 
 
 
+### Bind Mounts:
+
+Again like volumes, Bind Mounts are specific to the containers and not to the images, so we can not put them in the docker image file.
+We have to create the bind mount during the container creation and what ever is present in the bind mount remains there.
+
+## Difference between Bind mount and Volume:
+
+Though they both might look like similar solutions. However there is a difference between bind mount and volume.
+The volume named or Anon both will be managed by docker somewhere in your host machine.
+However the bind mount is a physical location of the folder that you can give while starting the container.
+
+### the bind mount command:
+docker run -v /folder/location:location in the docker container.
+as compared to volume
+docker run -v namedvolume:location in the docker container.
+
+Observe that for both the option used in the command is -v.
+
+
+
+
+
+
+
 
  
 

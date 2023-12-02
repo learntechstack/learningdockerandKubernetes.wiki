@@ -19,7 +19,7 @@ docker start -i containerName:
 docker run -i imageName
 
 #### Entering inside a running docker container.
-docker exec -it :containerName bash
+docker exec -it containerName bash
 
 
 #### Repository is actually the same as Image.

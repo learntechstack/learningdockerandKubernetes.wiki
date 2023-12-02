@@ -18,6 +18,9 @@ docker attach containerName: This will attach a running detached container again
 docker start -i containerName:
 docker run -i imageName
 
+#### Entering inside a running docker container.
+docker exec -it <containerName> bash
+
 
 #### Repository is actually the same as Image.
 

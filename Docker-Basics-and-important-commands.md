@@ -30,3 +30,10 @@ docker pull imagename : download the image.
 
 ### To check the logs of the container :
 docker logs container name
+
+## Docker Compose:
+So create a Docker compose file, then from the same directory if we run
+docker-compose up. : It will pick the docker-compose.yml file and will generate the infrastructure for us.
+
+If the name of the docker compose file is different, then the docker compose command will be like this:
+docker-compose -f file_name up.
